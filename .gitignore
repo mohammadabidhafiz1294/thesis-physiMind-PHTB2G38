@@ -1,0 +1,74 @@
+# Python and environment artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+.serena/
+
+# Jupyter checkpoints and notebook temp files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+~$*
+
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files, caches, and logs
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tmp
+*.temp
+*.log
+logs/
+
+# Secrets and credentials (never commit these)
+.env
+.env.*
+*.token
+*.key
+*.pem
+secrets/
+credentials.json
+service-account*.json
+
+# Generated data and run artifacts (keep manifests and documentation)
+04_data/raw/**
+04_data/processed/**
+04_data/derived/**
+04_data/outputs/**
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+*.ckpt
+*.pt
+*.pth
+
+# Explicitly keep small documentation and manifests trackable
+!04_data/README.md
+!04_data/manifests/**
+!04_data/manifests/**/*.json
+!04_data/manifests/**/*.yaml
+!04_data/manifests/**/*.yml
+
+quantum-eigenstate-tracking-research-shortlist.json
