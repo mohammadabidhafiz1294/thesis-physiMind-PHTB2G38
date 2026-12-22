@@ -1,0 +1,13 @@
+# Proposed baseline dependencies — NOT installed or tested during repository preparation.
+# Review and pin versions after implementation is approved and a clean environment is validated.
+numpy
+scipy
+matplotlib
+pandas
+scikit-learn
+
+# Optional topic-specific candidates (uncomment only after review):
+# torch        # T6, T5, T3, optional T1 neural baseline
+# qutip        # T6 reference; documentation lists Python 3.12+, NumPy 1.26.0+, SciPy 1.13+
+# pysindy      # T8 baseline; fallback is direct STLS/STRidge and weak-form regression
+# scikit-fem   # T1 CEM discretization; documentation lists Python 3.11+
